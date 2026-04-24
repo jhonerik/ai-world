@@ -1,4 +1,21 @@
 /**
+ * AI WORLD - JavaScript de Funcionalidades Interactivas
+ * =================================================================
+ * Este archivo contiene toda la lógica de interactividad de la página:
+ * animaciones Canvas, quizzes dinámicos, chatbot simulado y visualizaciones.
+ *
+ * Módulos principales:
+ * - Partículas interactivas (Canvas API)
+ * - Animaciones de scroll (Intersection Observer)
+ * - Quiz de conocimientos (DOM manipulation)
+ * - Generador de prompts (Templates dinámicos)
+ * - Chatbot simulado (Keyword matching)
+ * - Visualizador de red neuronal (Canvas Animation)
+ *
+ * Autor: Cascade AI
+ * Fecha: 2026-04-23
+ * Actualizado vía: GitHub MCP (Model Context Protocol)
+ *
  * ============================================
  * JAVASCRIPT - FUNCIONALIDADES INTERACTIVAS
  * ============================================
