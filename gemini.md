@@ -1,0 +1,1 @@
+Antes de cada tarea, lee .agent_protocol.md para saber qué hizo el agente anterior. Al terminar, escribe un resumen de tus cambios ahí.

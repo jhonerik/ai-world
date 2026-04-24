@@ -1,0 +1,527 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <!-- Metadatos básicos de la página -->
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Inteligencia Artificial - El Futuro Hoy</title>
+    
+    <!-- Enlace a la hoja de estilos externa -->
+    <link rel="stylesheet" href="styles.css">
+    
+    <!-- Fuente de Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- ============================================
+         BARRA DE NAVEGACIÓN FIJA
+         ============================================ -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <div class="logo">
+                <!-- Icono de cerebro como logo -->
+                <span class="logo-icon">🧠</span>
+                <span class="logo-text">AI World</span>
+            </div>
+            <!-- Menú de navegación -->
+            <ul class="nav-links">
+                <li><a href="#inicio" class="nav-link active">Inicio</a></li>
+                <li><a href="#historia" class="nav-link">Historia</a></li>
+                <li><a href="#tipos" class="nav-link">Tipos</a></li>
+                <li><a href="#aplicaciones" class="nav-link">Aplicaciones</a></li>
+                <li><a href="#futuro" class="nav-link">Futuro</a></li>
+                <li><a href="#interactivo" class="nav-link">Zona Interactiva</a></li>
+            </ul>
+            <!-- Botón de menú para móvil -->
+            <button class="mobile-menu-btn" id="mobileMenuBtn">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+    </nav>
+
+    <!-- ============================================
+         SECCIÓN HERO - PRESENTACION PRINCIPAL
+         ============================================ -->
+    <section class="hero" id="inicio">
+        <!-- Canvas para efecto de partículas animadas -->
+        <canvas id="particlesCanvas"></canvas>
+        
+        <div class="hero-content">
+            <!-- Título principal con animación de escritura -->
+            <h1 class="hero-title">
+                <span class="typing-text">Inteligencia Artificial</span>
+                <span class="cursor">|</span>
+            </h1>
+            
+            <!-- Subtítulo descriptivo -->
+            <p class="hero-subtitle">
+                Descubre el mundo de la IA: desde sus orígenes hasta las tecnologías 
+                que están transformando nuestra realidad
+            </p>
+            
+            <!-- Botones de llamada a la acción -->
+            <div class="hero-buttons">
+                <a href="#interactivo" class="btn btn-primary">
+                    <span>🚀</span> Explorar
+                </a>
+                <a href="#tipos" class="btn btn-secondary">
+                    <span>📚</span> Aprender
+                </a>
+            </div>
+        </div>
+        
+        <!-- Indicador de scroll -->
+        <div class="scroll-indicator">
+            <div class="mouse">
+                <div class="wheel"></div>
+            </div>
+            <p>Desplázate para explorar</p>
+        </div>
+    </section>
+
+    <!-- ============================================
+         SECCIÓN ESTADÍSTICAS EN TIEMPO REAL
+         ============================================ -->
+    <section class="stats-section">
+        <div class="container">
+            <div class="stats-grid">
+                <!-- Cada stat-card tiene un contador animado -->
+                <div class="stat-card">
+                    <div class="stat-number" data-target="1956">0</div>
+                    <div class="stat-label">Año del término "IA"</div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-number" data-target="175">0</div>
+                    <div class="stat-label">Billones USD mercado 2030</div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-number" data-target="85">0</div>
+                    <div class="stat-label">% empresas usando IA 2025</div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-number" data-target="500">0</div>
+                    <div class="stat-label">Millones de usuarios IA</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ============================================
+         SECCIÓN HISTORIA DE LA IA
+         ============================================ -->
+    <section class="history-section" id="historia">
+        <div class="container">
+            <h2 class="section-title">📜 Historia de la IA</h2>
+            <p class="section-subtitle">Un viaje a través del tiempo</p>
+            
+            <!-- Línea de tiempo interactiva -->
+            <div class="timeline">
+                <div class="timeline-item" data-year="1950">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content">
+                        <h3>Test de Turing</h3>
+                        <p>Alan Turing propone el famoso test para determinar si una máquina puede "pensar".</p>
+                    </div>
+                </div>
+                
+                <div class="timeline-item" data-year="1956">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content">
+                        <h3>Nacimiento de la IA</h3>
+                        <p>John McCarthy acuña el término "Inteligencia Artificial" en la conferencia de Dartmouth.</p>
+                    </div>
+                </div>
+                
+                <div class="timeline-item" data-year="1997">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content">
+                        <h3>Deep Blue</h3>
+                        <p>La computadora de IBM derrota al campeón mundial de ajedrez Garry Kasparov.</p>
+                    </div>
+                </div>
+                
+                <div class="timeline-item" data-year="2012">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content">
+                        <h3>Deep Learning Revolution</h3>
+                        <p>AlexNet gana ImageNet, iniciando la revolución del aprendizaje profundo.</p>
+                    </div>
+                </div>
+                
+                <div class="timeline-item" data-year="2022">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content">
+                        <h3>Era de los LLMs</h3>
+                        <p>ChatGPT demuestra el poder de los Grandes Modelos de Lenguaje al público general.</p>
+                    </div>
+                </div>
+                
+                <div class="timeline-item" data-year="2024">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content">
+                        <h3>IA Multimodal</h3>
+                        <p>Modelos que procesan texto, imagen, audio y video simultáneamente.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ============================================
+         SECCIÓN TIPOS DE IA
+         ============================================ -->
+    <section class="types-section" id="tipos">
+        <div class="container">
+            <h2 class="section-title">🔬 Tipos de Inteligencia Artificial</h2>
+            
+            <!-- Grid de tarjetas de tipos de IA -->
+            <div class="types-grid">
+                <div class="type-card" data-type="ani">
+                    <div class="type-icon">🤖</div>
+                    <h3>IA Débil (ANI)</h3>
+                    <p>Inteligencia Artificial Estrecha. Diseñada para tareas específicas como reconocimiento de voz, traducción o juegos.</p>
+                    <div class="type-examples">
+                        <span class="tag">Siri</span>
+                        <span class="tag">Alexa</span>
+                        <span class="tag">Netflix</span>
+                    </div>
+                </div>
+                
+                <div class="type-card" data-type="agi">
+                    <div class="type-icon">🧠</div>
+                    <h3>IA General (AGI)</h3>
+                    <p>Inteligencia Artificial General. Capacidad humana de aprender, razonar y resolver problemas en cualquier dominio.</p>
+                    <div class="type-examples">
+                        <span class="tag status">En desarrollo</span>
+                    </div>
+                </div>
+                
+                <div class="type-card" data-type="asi">
+                    <div class="type-icon">🌟</div>
+                    <h3>Superinteligencia (ASI)</h3>
+                    <p>Inteligencia que supera a los humanos en prácticamente todos los campos: creatividad, sabiduría, estrategia.</p>
+                    <div class="type-examples">
+                        <span class="tag future">Futuro</span>
+                    </div>
+                </div>
+                
+                <div class="type-card" data-type="machine">
+                    <div class="type-icon">📊</div>
+                    <h3>Machine Learning</h3>
+                    <p>Algoritmos que mejoran automáticamente mediante la experiencia y el análisis de datos.</p>
+                    <div class="type-examples">
+                        <span class="tag">Predicciones</span>
+                        <span class="tag">Clasificación</span>
+                    </div>
+                </div>
+                
+                <div class="type-card" data-type="deep">
+                    <div class="type-icon">🕸️</div>
+                    <h3>Deep Learning</h3>
+                    <p>Redes neuronales profundas con múltiples capas que imitan el funcionamiento del cerebro humano.</p>
+                    <div class="type-examples">
+                        <span class="tag">Visión</span>
+                        <span class="tag">NLP</span>
+                        <span class="tag">Automóviles</span>
+                    </div>
+                </div>
+                
+                <div class="type-card" data-type="gen">
+                    <div class="type-icon">🎨</div>
+                    <h3>IA Generativa</h3>
+                    <p>Crea contenido nuevo: imágenes, música, texto, código y video a partir de prompts.</p>
+                    <div class="type-examples">
+                        <span class="tag">GPT</span>
+                        <span class="tag">DALL-E</span>
+                        <span class="tag">Midjourney</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ============================================
+         SECCIÓN APLICACIONES DE LA IA
+         ============================================ -->
+    <section class="applications-section" id="aplicaciones">
+        <div class="container">
+            <h2 class="section-title">🌍 Aplicaciones de la IA</h2>
+            
+            <!-- Tabs interactivas para diferentes industrias -->
+            <div class="tabs-container">
+                <div class="tabs-header">
+                    <button class="tab-btn active" data-tab="salud">🏥 Salud</button>
+                    <button class="tab-btn" data-tab="educacion">📚 Educación</button>
+                    <button class="tab-btn" data-tab="finanzas">💰 Finanzas</button>
+                    <button class="tab-btn" data-tab="transporte">🚗 Transporte</button>
+                    <button class="tab-btn" data-tab="arte">🎨 Arte</button>
+                </div>
+                
+                <div class="tabs-content">
+                    <!-- Contenido de cada tab -->
+                    <div class="tab-panel active" id="salud">
+                        <div class="panel-content">
+                            <div class="panel-image">🏥</div>
+                            <div class="panel-text">
+                                <h3>IA en Medicina</h3>
+                                <ul>
+                                    <li>Diagnóstico de enfermedades mediante análisis de imágenes médicas</li>
+                                    <li>Descubrimiento acelerado de nuevos fármacos</li>
+                                    <li>Medicina personalizada basada en genómica</li>
+                                    <li>Robots quirúrgicos de precisión milimétrica</li>
+                                    <li>Predicción de brotes epidemiológicos</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="tab-panel" id="educacion">
+                        <div class="panel-content">
+                            <div class="panel-image">📚</div>
+                            <div class="panel-text">
+                                <h3>IA en Educación</h3>
+                                <ul>
+                                    <li>Tutores virtuales personalizados 24/7</li>
+                                    <li>Adaptación automática del contenido al ritmo del estudiante</li>
+                                    <li>Corrección automática de exámenes y tareas</li>
+                                    <li>Detección temprana de dificultades de aprendizaje</li>
+                                    <li>Traducción en tiempo real para educación global</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="tab-panel" id="finanzas">
+                        <div class="panel-content">
+                            <div class="panel-image">💰</div>
+                            <div class="panel-text">
+                                <h3>IA en Finanzas</h3>
+                                <ul>
+                                    <li>Detección de fraudes en tiempo real</li>
+                                    <li>Trading algorítmico de alta frecuencia</li>
+                                    <li>Evaluación de riesgos crediticios</li>
+                                    <li>Asesores financieros robóticos (robo-advisors)</li>
+                                    <li>Análisis de sentimiento de mercado</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="tab-panel" id="transporte">
+                        <div class="panel-content">
+                            <div class="panel-image">🚗</div>
+                            <div class="panel-text">
+                                <h3>IA en Transporte</h3>
+                                <ul>
+                                    <li>Vehículos autónomos de nivel 5</li>
+                                    <li>Optimización de rutas logísticas</li>
+                                    <li>Predicción de mantenimiento preventivo</li>
+                                    <li>Gestión inteligente del tráfico urbano</li>
+                                    <li>Drones de entrega automatizada</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="tab-panel" id="arte">
+                        <div class="panel-content">
+                            <div class="panel-image">🎨</div>
+                            <div class="panel-text">
+                                <h3>IA en Arte y Creatividad</h3>
+                                <ul>
+                                    <li>Generación de imágenes a partir de descripciones</li>
+                                    <li>Composición musical asistida por IA</li>
+                                    <li>Escritura creativa y guiones</li>
+                                    <li>Diseño de productos y arquitectura</li>
+                                    <li>Restauración de obras antiguas</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ============================================
+         SECCIÓN FUTURO DE LA IA
+         ============================================ -->
+    <section class="future-section" id="futuro">
+        <div class="container">
+            <h2 class="section-title">🔮 El Futuro de la IA</h2>
+            
+            <div class="future-grid">
+                <div class="future-card">
+                    <div class="future-year">2025-2027</div>
+                    <h3>Agentes Autónomos</h3>
+                    <p>IA que pueden realizar tareas complejas de múltiples pasos sin supervisión humana constante.</p>
+                </div>
+                
+                <div class="future-card">
+                    <div class="future-year">2028-2030</div>
+                    <h3>IA Científica</h3>
+                    <p>Descubrimiento automático de nuevos materiales, medicamentos y teorías científicas.</p>
+                </div>
+                
+                <div class="future-card">
+                    <div class="future-year">2030-2035</div>
+                    <h3>Humanos Aumentados</h3>
+                    <p>Interfaces cerebro-computadora y asistentes IA integrados en nuestra vida cotidiana.</p>
+                </div>
+                
+                <div class="future-card">
+                    <div class="future-year">2035+</div>
+                    <h3>Singularity</h3>
+                    <p>Punto de inflexión donde la IA supera la inteligencia humana colectiva.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ============================================
+         SECCIÓN ZONA INTERACTIVA
+         ============================================ -->
+    <section class="interactive-section" id="interactivo">
+        <div class="container">
+            <h2 class="section-title">🎮 Zona Interactiva</h2>
+            <p class="section-subtitle">Experimenta con estas herramientas de IA</p>
+            
+            <div class="interactive-grid">
+                <!-- Quiz sobre IA -->
+                <div class="interactive-card quiz-card">
+                    <h3>🧩 Quiz: ¿Cuánto sabes de IA?</h3>
+                    <div id="quizContainer">
+                        <div class="quiz-question" id="quizQuestion">
+                            <p>¿En qué año se acuñó el término "Inteligencia Artificial"?</p>
+                            <div class="quiz-options">
+                                <button class="quiz-option" data-correct="false">1945</button>
+                                <button class="quiz-option" data-correct="true">1956</button>
+                                <button class="quiz-option" data-correct="false">1969</button>
+                                <button class="quiz-option" data-correct="false">1980</button>
+                            </div>
+                        </div>
+                        <div class="quiz-result" id="quizResult" style="display: none;">
+                            <p id="resultText"></p>
+                            <button class="btn btn-primary" id="nextQuestion">Siguiente pregunta</button>
+                        </div>
+                    </div>
+                    <div class="quiz-score">Puntuación: <span id="score">0</span>/5</div>
+                </div>
+                
+                <!-- Generador de prompts -->
+                <div class="interactive-card prompt-card">
+                    <h3>✨ Generador de Prompts</h3>
+                    <p>Descubre cómo crear prompts efectivos para IA generativa</p>
+                    
+                    <div class="prompt-builder">
+                        <select id="promptCategory">
+                            <option value="">Selecciona una categoría...</option>
+                            <option value="imagen">🎨 Generar Imagen</option>
+                            <option value="texto">📝 Escribir Texto</option>
+                            <option value="codigo">💻 Generar Código</option>
+                            <option value="analisis">🔍 Análisis de Datos</option>
+                        </select>
+                        
+                        <input type="text" id="promptTopic" placeholder="¿Sobre qué tema? (ej: un gato astronauta)">
+                        
+                        <button class="btn btn-primary" id="generatePrompt">Generar Prompt</button>
+                        
+                        <div class="prompt-output" id="promptOutput">
+                            <p>Tu prompt optimizado aparecerá aquí...</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Simulador de Chatbot -->
+                <div class="interactive-card chat-card">
+                    <h3>💬 Simulador de Chatbot</h3>
+                    <p>Experimenta cómo responde un asistente de IA</p>
+                    
+                    <div class="chat-container" id="chatContainer">
+                        <div class="chat-message bot">
+                            <div class="message-avatar">🤖</div>
+                            <div class="message-content">
+                                ¡Hola! Soy un simulador de IA. Pregúntame sobre inteligencia artificial.
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="chat-input-container">
+                        <input type="text" id="chatInput" placeholder="Escribe tu pregunta...">
+                        <button id="sendMessage">➤</button>
+                    </div>
+                    
+                    <div class="suggested-questions">
+                        <span class="suggestion" data-question="¿Qué es la IA?">¿Qué es la IA?</span>
+                        <span class="suggestion" data-question="¿Cómo funciona el machine learning?">¿Cómo funciona ML?</span>
+                        <span class="suggestion" data-question="¿La IA reemplazará a los humanos?">¿Nos reemplazará?</span>
+                    </div>
+                </div>
+                
+                <!-- Visualizador de Red Neuronal -->
+                <div class="interactive-card neural-card">
+                    <h3>🕸️ Visualizador Neural</h3>
+                    <p>Observa cómo fluye la información en una red neuronal</p>
+                    
+                    <canvas id="neuralCanvas" width="300" height="250"></canvas>
+                    
+                    <div class="neural-controls">
+                        <button class="btn btn-small" id="startNeural">▶ Iniciar</button>
+                        <button class="btn btn-small" id="resetNeural">↻ Reiniciar</button>
+                    </div>
+                    
+                    <div class="neural-info">
+                        <p><strong>Capa de entrada:</strong> 3 neuronas</p>
+                        <p><strong>Capa oculta:</strong> 4 neuronas</p>
+                        <p><strong>Capa de salida:</strong> 2 neuronas</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ============================================
+         PIE DE PÁGINA
+         ============================================ -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h4>AI World</h4>
+                    <p>Explorando el fascinante mundo de la Inteligencia Artificial.</p>
+                </div>
+                
+                <div class="footer-section">
+                    <h4>Enlaces Rápidos</h4>
+                    <ul>
+                        <li><a href="#historia">Historia</a></li>
+                        <li><a href="#tipos">Tipos de IA</a></li>
+                        <li><a href="#aplicaciones">Aplicaciones</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-section">
+                    <h4>Recursos</h4>
+                    <ul>
+                        <li><a href="https://openai.com" target="_blank">OpenAI</a></li>
+                        <li><a href="https://deepmind.google" target="_blank">DeepMind</a></li>
+                        <li><a href="https://huggingface.co" target="_blank">Hugging Face</a></li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>&copy; 2026 AI World. Creado con 💜 y mucha IA.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Botón para volver al inicio -->
+    <button class="back-to-top" id="backToTop">⬆</button>
+
+    <!-- Enlace al archivo JavaScript -->
+    <script src="script.js"></script>
+</body>
+</html>
